@@ -1,32 +1,50 @@
-# ANGUTEK CURRENT-STATUS.md
-Last updated: 2026-10-30 14:25 (UTC+4, Asia/Dubai)
-Master Context: see MASTER-CONTEXT.md (owner-supplied constitution, 2026-10-30)
+# ANGUTEK™ CURRENT-STATUS
 
-## Account & Registration Status
+**Last updated:** 2026-10-31 00:39 (Asia/Dubai, UTC+4)  
+**Master Context:** `ANGUTEK-MASTER-CONTEXT.md`  
+**Evidence:** `docs/evidence/EVIDENCE-REGISTER.md`
+
+## Summary
+
+| Area | Status | Notes |
+|------|--------|-------|
+| Master brand | ACTIVE (building) | ANGUTEK™ under ABDULLAH TRADING – F.Z.C |
+| Logo Master Kit v1.0 | FROZEN | ADR-0001; 16 files hashed |
+| GitHub user `angutek` | OWNER-REPORTED / profile set | Profile avatar/name/bio/URL set (see Evidence) |
+| GitHub org `angutek-hq` | OWNER-REPORTED created | Free plan; https://github.com/angutek-hq ; created 2026-10-31 |
+| Repo `angutek-architecture` | PENDING transfer verification | Transfer initiated 2026-10-31 00:38 Asia/Dubai |
+| Domain `angutek.com` | OWNER-REPORTED | On Cloudflare; A `@` → `76.76.21.21` pending owner |
+| Cloudflare email → `admin@angutek.com` | PENDING | Owner-reported change incomplete / unverified |
+| Architecture docs v1.0 | LOCAL STAGING READY | This tree under `/workspace/angutek/repo-staging/angutek-architecture/` |
+| ANGUTEK.com public site | NOT LIVE on apex | Build not started as production site under new architecture tree |
+| 2FA on critical accounts | PENDING | Owner action |
+| Cost | $0 | Nothing paid this session |
+
+## Account & foundation checklist (A-*)
+
 | ID | Item | Status | Evidence |
-|---|---|---|---|
-| A-01 | Master/recovery email Angutekai@gmail.com; public/pro email admin@angutek.com (Zoho) | IN PROGRESS | Owner decision 2026-10-30 15:12. Zoho DNS verified (MX/SPF/DMARC) 14:41. Gmail 2FA/recovery NOT VERIFIED |
-| A-02 | GitHub owner account `angutek` (user account, login admin@angutek.com) | EVIDENCE PENDING (2FA likely OFF) | 15:13 Angutekai@gmail.com added, UNVERIFIED, backup email not set yet; 2026-10-30 14:44 browser sign-in succeeded with no 2FA prompt |
-| A-03 | GitHub ANGUTEK organisation | NOT STARTED | angutek is a user account; no org exists |
-| A-04 | angutek-architecture repo | BUILDING | https://github.com/angutek/angutek-architecture created PRIVATE with README 2026-10-30 14:44; docs not yet committed |
-| A-05 | Cloudflare account | EVIDENCE PENDING | Login traveltripworld8@gmail.com (TravelTrip email, owner wants new ANGUTEK owner) |
-| A-06 | angutek.com Cloudflare onboarding | BLOCKED (A record missing) | NS delegated to Cloudflare (DoH query 2026-10-30); https://angutek.com did not respond (no site live) |
-| A-07 | Foundation security | NOT VERIFIED | 2FA/recovery unknown |
-| B-01/B-02 | Microsoft Startups / Azure | DEFERRED | — |
-| C-01/C-02 | Search Console / Business Profile | WAITING FOR WEBSITE | — |
-| D-* | Payments, identity, email, analytics, social | NOT REQUIRED / LATER | — |
+|----|------|--------|----------|
+| A-01 | Emails: `Angutekai@gmail.com` master/recovery; `admin@angutek.com` public | OWNER-REPORTED policy | ADR-0003; Evidence E-EMAIL-01 |
+| A-02 | GitHub user `angutek` | PROFILE SET (owner-reported/verified via prior session notes) | E-GH-USER-01 |
+| A-03 | GitHub org `angutek-hq` | CREATED (free) 2026-10-31 | E-GH-ORG-01 |
+| A-04 | `angutek-architecture` under org | TRANSFER PENDING VERIFICATION | E-GH-REPO-01 |
+| A-05 | Cloudflare account | OWNER-REPORTED complete; email change PENDING | E-CF-01 |
+| A-06 | `angutek.com` on Cloudflare | OWNER-REPORTED; A record pending owner | E-DNS-01 |
+| A-07 | Foundation security (2FA) | PENDING | E-SEC-01 |
 
-Local work on box: /workspace/angutek/site (draft index.html + vercel.json, not deployed, NOT VERIFIED), /workspace/angutek/brand-evidence (logos, archives, SHA256SUMS).
+## Session 2026-10-31 ~00:39 Asia/Dubai
 
-Cost incurred: $0
-
-See HANDOFF-from-TravelTrip-2026-10-30.md for full details.
+- Prepared **local-only** complete repo tree at `/workspace/angutek/repo-staging/angutek-architecture/` for `angutek-hq/angutek-architecture`.
+- Included Master Context, Current Status, AGENTS.md, Architecture v1.0, ADR-0001/0002/0003, Evidence Register, Security Policy, Roadmap, trademark research copy, and Master Logo Kit v1.0 (16 files + SHA-256 README).
+- **Did not push** anywhere.
+- Secrets scan run on staging tree before finish.
 
 ## Next 3 actions
-1. Owner adds Cloudflare DNS A @ -> 76.76.21.21 (DNS only) so angutek.com loads the Vercel site.
-2. Owner turns on 2FA for Zoho, GitHub (angutek) and Bluesky, and changes the Cloudflare login to admin@angutek.com.
-3. Create private repo angutek/angutek-architecture and commit MASTER-CONTEXT.md, CURRENT-STATUS.md and the handoff.
 
-## Documents
-- docs/ANGUTEK_Account_Registration_Checklist_v1.1.pdf (owner-supplied 2026-10-30, 6 pages) + text copy docs/checklist-v1.1.txt. Current focus: A-01 to A-07 only.
-- 2026-10-30 20:47 Owner selected OFFICIAL logo (arrow-A + ANGUTEK wordmark, colors #071A33 #087BFF #FFFFFF #000000). Files: brand-evidence/logos/OFFICIAL-*.png. Trademark: NOT registered (on hold, needs owner budget approval); use ™.
+1. **Verify** the GitHub repo transfer into `angutek-hq` and **upload** this staging tree into `angutek-hq/angutek-architecture` (owner/agent with push authority).
+2. **Owner** enables **2FA** on critical accounts and **verifies** Cloudflare login/email change to `admin@angutek.com`.
+3. **Start ANGUTEK.com build** (after architecture repo is in place and DNS owner steps are clear).
+
+## Cost
+
+**$0**
