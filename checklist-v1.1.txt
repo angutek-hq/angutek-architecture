@@ -1,0 +1,417 @@
+WORLD MASTER BRAND - FOUNDATION RECORD
+
+ANGUTEK
+Account & Registration Checklist
+Zero-Cost-First Plan | Version 1.1 | 29 October 2026
+
+Core rule: Build international. Spend like the budget is zero. Do not buy a subscription merely
+because it appears in this document. Start with free accounts and activate paid/cloud resources only
+when a verified operational requirement justifies the cost.
+
+Phase 1 - Foundation Accounts: Do Now
+Account / Action
+
+[ ] A-01 Master/Admin
+Email
+
+[ ] A-02 GitHub Owner
+Account
+
+[ ] A-03 GitHub
+Organisation:
+ANGUTEK
+
+Why ANGUTEK needs it
+
+Official link / cost target
+
+Master ownership, sign-in and
+recovery identity for critical
+ANGUTEK accounts. Enable 2FA
+and keep recovery information
+private.
+
+Use an owner-controlled email
+identity.
+Target: $0
+
+Owner-controlled access for source
+code, architecture, evidence and
+version history.
+
+https://github.com/signup
+
+Central container for ANGUTEK
+repositories, access and collaborative
+development.
+
+https://docs.github.com/
+
+Target: $0
+
+articles/creating-a-neworganization-from-scratch
+
+Target: Free-first
+
+[ ] A-04 angutekarchitecture
+Repository
+
+[ ] A-05 Cloudflare
+Account
+
+[ ] A-06
+ANGUTEK.com
+Cloudflare
+Onboarding
+
+Permanent project memory. Store
+Master Context, Current Status,
+ADRs, evidence, security rules and
+roadmap.
+
+Create inside GitHub ANGUTEK
+organisation.
+Target: $0
+
+DNS, edge/security controls and
+future deployment routing for
+ANGUTEK.com.
+
+https://dash.cloudflare.com/
+
+Bring the master domain into the
+planned DNS/edge architecture.
+Existing DNS records must be
+reviewed before changing
+nameservers.
+
+Performed from Cloudflare
+dashboard after account setup.
+Status: Plan/verify first
+
+signup
+
+Target: Free plan
+
+[ ] A-07 Foundation
+Security
+
+Reduce account-takeover and
+ownership risk from day one.
+
+Repository starter files:
+ANGUTEK-MASTER-CONTEXT.md
+CURRENT-STATUS.md
+AGENTS.md
+docs/architecture/
+docs/ADR/
+docs/evidence/
+docs/security/
+docs/roadmap/
+
+Unique passwords; 2FA; owner
+recovery; no secrets in GitHub/
+chat.
+Target: $0
+
+Phase 2 - After Foundation
+Account
+
+[ ] B-01
+Microsoft for
+Startups
+
+[ ] B-02
+Microsoft
+Azure
+
+Purpose
+
+Official link / status
+
+Apply for applicable startup
+resources/credits before spending
+cash on major cloud infrastructure.
+
+https://startups.microsoft.com/
+
+Future backend, API, data, AI or
+workload infrastructure when
+requirements justify it.
+
+https://azure.microsoft.com/en-us/
+
+Status: After Phase 1
+
+pricing/purchase-options/azureaccount
+
+Status: Deferred
+
+Azure timing: Microsoft currently advertises a new-customer Azure Free Account with $200 credit
+for 30 days alongside free-service allowances. Do not activate it just to “have an Azure account” if the
+project is not ready to use the benefit.
+
+Phase 3 - After ANGUTEK.com Is Live
+Account
+
+[ ] C-01 Google
+Search
+Console
+
+[ ] C-02 Google
+Business
+Profile
+
+Purpose
+
+Official link / timing
+
+Monitor Google Search traffic and indexing,
+submit sitemaps/URLs and investigate
+search/indexing issues.
+
+https://search.google.com/
+
+Google business presence only if ANGUTEK
+meets Google's eligibility requirements and
+can be represented accurately.
+
+https://
+
+search-console/about
+
+When: Website live
+
+business.google.com/
+
+Status: Eligibility review first
+
+Phase 4 - Only When Business Requires
+Future account/
+system
+
+Why / trigger
+
+[]
+
+Payment Provider
+
+Only when ANGUTEK has a verified payment/subscription/marketplace flow.
+
+[]
+
+Customer Identity
+Provider
+
+When products require shared customer registration/sign-in.
+
+[]
+
+Business Email
+Service
+
+When public operations require addresses such as hello@, support@,
+security@ or legal@angutek.com.
+
+[]
+
+Analytics
+
+When ANGUTEK.com/products are live and measurement requirements are
+defined.
+
+[]
+
+Social Brand
+Accounts
+
+Create deliberately on platforms ANGUTEK can maintain; do not create many
+empty profiles.
+
+[]
+
+Product-specific
+Providers
+
+AI, database, storage, email, payments and other vendors only after the
+product architecture identifies a verified requirement.
+
+One-by-One Completion Order
+#
+
+Task
+
+Status
+
+Evidence to Save
+
+01
+
+Verify Master/Admin Email
+
+NOT STARTED
+
+Owner confirmation; 2FA/recovery
+confirmation without revealing secrets
+
+02
+
+Create/verify GitHub owner
+account
+
+NOT STARTED
+
+Account/profile reference
+
+03
+
+Create ANGUTEK GitHub
+organisation
+
+NOT STARTED
+
+Organisation URL + settings evidence
+
+04
+
+Create angutek-architecture
+repository
+
+NOT STARTED
+
+Repository URL + initial commit SHA
+
+05
+
+Add Master Context +
+CURRENT-STATUS.md
+
+NOT STARTED
+
+Commit SHA / PR
+
+06
+
+Verify GitHub security/2FA/
+recovery
+
+NOT STARTED
+
+Redacted configuration evidence
+
+07
+
+Create/verify Cloudflare account
+
+NOT STARTED
+
+Account presence + email verification
+evidence
+
+08
+
+Inventory current ANGUTEK.com
+DNS before changes
+
+NOT STARTED
+
+DNS export/screenshot
+
+09
+
+Onboard ANGUTEK.com to
+Cloudflare when approved
+
+NOT STARTED
+
+Zone/nameserver/DNS evidence
+
+10
+
+Create angutek-web repository
+
+NOT STARTED
+
+Repository URL + commit
+
+11
+
+First free deployment
+
+NOT STARTED
+
+Deployment log/ID + commit SHA
+
+12
+
+Security and functional
+verification
+
+NOT STARTED
+
+Dated test report
+
+13
+
+Launch ANGUTEK.com
+
+NOT STARTED
+
+Production deployment evidence
+
+14
+
+Set up Search Console
+
+WAITING FOR
+SITE
+
+Verified property evidence
+
+15
+
+Evaluate Microsoft for Startups
+
+AFTER
+FOUNDATION
+
+Application/eligibility record if submitted
+
+Ownership & Security Rules
+• Critical accounts remain under ANGUTEK/owner control.
+• Agents/developers receive only minimum required access.
+
+• Never paste passwords, secret keys, access tokens or recovery codes into chat, GitHub, evidence
+documents or public material.
+• Do not mark an account CONFIGURED, VERIFIED or LIVE unless evidence exists.
+• Do not purchase a service without a stated purpose, cost and owner approval.
+
+Evidence Record for Each Account
+Account ID:
+Provider:
+Purpose:
+Owner role:
+Created/verified date:
+2FA: YES / NO / NOT VERIFIED
+Recovery: CONFIGURED / NOT VERIFIED
+Current cost:
+Status:
+Evidence reference:
+Next action:
+
+Source Notes
+• GitHub official signup supports creation of a free account and advertises core repository/collaboration
+features.
+• Cloudflare provides its official account signup flow.
+• Microsoft for Startups advertises startup resources and credits; actual benefits depend on programme
+eligibility/progress.
+• Microsoft Azure states the new-customer Free Account includes a $200 credit usable within 30 days
+plus free-service allowances.
+• Google Search Console provides Search traffic/performance, sitemap/indexing and issue reporting
+tools.
+Record note: This checklist is an internal planning/control document, not evidence that any account has been created. Each
+completed item requires its own dated evidence. Pricing, programme terms and eligibility can change; verify provider terms at
+the time of activation.
+ANGUTEK - Adapt. Endure. Evolve. | Account & Registration Checklist v1.1 | Zero-Cost-First
+
+

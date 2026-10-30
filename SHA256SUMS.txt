@@ -1,0 +1,41 @@
+# sha256 of ANGUTEK brand evidence files — 2026-10-30 12:55:16 +04 (UTC+0400)
+d138d0d84a4635661988208ee4a8ed5461dcbf71cf54f7179767a8b7b20a4e41  /workspace/angutek/brand-evidence/README.md
+a08df9ff176f3dc2ad00f01ae5282c617bf535cc2fca3b94c3855b77de316653  /workspace/angutek/brand-evidence/archives/archive-urls.txt
+a8a913d6590976118e04e474907375062de848f10de902bae5e5219d70ce06c2  /workspace/angutek/brand-evidence/archives/results.tsv
+67de96246b910a51241dbbe01f96480266a67235e3f57159f27edecde3d3ca59  /workspace/angutek/brand-evidence/logos/README.md
+afdf36238a1ef2fb6fbf66858d7045362ef8dfc7d05f712bbbef5a0ec9f678cd  /workspace/angutek/brand-evidence/site-snapshot/index.html
+af28b830e9b19a3de12993b09ebe2e8afaacbc603ed1df62664807519b863de8  /workspace/angutek/brand-evidence/site-snapshot/vercel.json
+
+# site source
+afdf36238a1ef2fb6fbf66858d7045362ef8dfc7d05f712bbbef5a0ec9f678cd  /workspace/angutek/site/index.html
+af28b830e9b19a3de12993b09ebe2e8afaacbc603ed1df62664807519b863de8  /workspace/angutek/site/vercel.json
+91924d59c428ad390260ce6663af0597a42a6ce8e45cc36aa20deb2c26b63061  concept1-arrow-A.jpg
+1f5aee6d2fcdd70e222adfd72dd393dba8f0165ba816a8e14b57ecfc2b3708e3  concept2-hexagon-circuit.jpg
+d749c85f802b0940717e95048d089aecefaf3506c836308692765c83536125a5  owner-reference-arrow-A.png
+8cb720700c126b38aaa5e0a4d4699005104e72ccf4c5b1230a429b606073900c  refined-dark.jpg
+e5d7809087dfbd2816939f64cfea04828505dcac2a141fb38e99a308aa825a3b  refined-light.jpg
+593e47190997d0a9c841b499fad28d20b93d338154e1f81beeaa704e0e93dd79  AT-blue-slash.jpg
+b7444ff0a26302875588a59d3f86a89ad6f9a5cdf2bba3bd69495634ba7fc2f0  AT-mono-white.jpg
+911d827666616e866826937fadd9b88638a890631c42aa137c07a9f7d4740deb  OFFICIAL-brand-sheet.png
+6585aa03f6adf0350ab151d8fe913e0e943d78683fd526a2d8e5ee23206b553f  OFFICIAL-logo-light.png
+
+
+
+
+# ANGUTEK logo — clean geometric primitives (few-node polygons + cubic swoosh)
+6c32b56ba077d141f9d7be79374e5400db4e7072cd3a3356385b1bcc1ab7ecf1  brand/logo/angutek-logo-dark.svg
+3c85d14a931ccced2549acd7c8358688774e8e53659531ec313d63ddcdd54663  brand/logo/angutek-logo.svg
+f9d763297fba5d73127919c4bd4a9807f978f552d6e460172b6d6c369165b076  brand/logo/angutek-mono-black.svg
+00924b3888fce2f4f27ee01e6740e83125c28b64f73c4427afd8142308a83046  brand/logo/angutek-mono-white.svg
+6a29596ab14ced6b10be6b719c78196093382e9e08a10822cf55191ab936a70b  brand/logo/angutek-symbol-white.svg
+def5f7244da480558fec868d4439e8e39aa5cc9413f6ddfdf2780bb7f798b0e3  brand/logo/angutek-symbol.svg
+f2c9cc862419ddc3963c6c0984abc559c72cafd493bbaba6af3cbcbb4718eaae  brand/logo/apple-touch-icon.png
+2572a27bd5757a3044a34085e90cbd9b06afea885c5310cbb5428101f1502783  brand/logo/favicon-16.png
+77033b2fa7f16712036cce7657bd1b02cf89ea95d7f870df32a0c71a8d6de885  brand/logo/favicon-32.png
+5ecdc0458adc2ea2b6e0425461b3ad8af8fc00738b3c5b2be46024a038358fe5  brand/logo/favicon.ico
+def5f7244da480558fec868d4439e8e39aa5cc9413f6ddfdf2780bb7f798b0e3  brand/logo/favicon.svg
+fdaa674e351489ccc1b6048e23ecb59c15998233112cb1bdbfff1cc33af837a0  brand/logo/icon-192.png
+c9e1f6bafc339d17e8f348b0e3f778bd4ae64dad56b78637dabb0461b055c3c1  brand/logo/icon-512.png
+bf9abc08832a604a15f83e71cb67ce198ab2d4a291aad7f373afe0cae66be840  brand/logo/og-image.png
+2c4fc767ebf4225f2601ce96f72b08f8304d871097f3216d48bc89a6cb02c3db  brand/logo/preview.png
+169f59bde105d1bda873668182b6650f3a84cc6eb48cee0e43a530a88280416c  brand/logo/profile-1024.png
