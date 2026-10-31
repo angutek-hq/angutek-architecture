@@ -42,5 +42,12 @@
 - ADR-0001 Logo master freeze  
 - ADR-0002 GitHub organisation `angutek-hq`  
 - ADR-0003 Email policy  
+- ADR-0004 Cloudflare Pages hosting  
+- ADR-0005 First revenue product (wholesale parts B2B)  
+- ADR-0006 Parts MVP scope  
+- ADR-0007 Analytics deferred  
 - `docs/security/SECURITY-POLICY.md`  
-- `docs/roadmap/ROADMAP.md`
+- `docs/roadmap/ROADMAP.md`  
+- `docs/products/README.md`  
+- `docs/operations/OPERATIONS-BASELINE.md`  
+- `docs/checklists/OWNER-ACTION-LIST.md`
