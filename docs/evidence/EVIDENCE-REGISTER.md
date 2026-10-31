@@ -2,7 +2,7 @@
 
 **Rule:** Mark **VERIFIED** only when evidence is listed below and still applicable. Otherwise use **PENDING** or **OWNER-REPORTED**.  
 **Timezone:** Asia/Dubai (UTC+4)  
-**Last updated:** 2026-10-31 13:40 (Asia/Dubai)
+**Last updated:** 2026-10-31 15:10 (Asia/Dubai)
 
 ---
 
@@ -123,3 +123,49 @@ Attach dated proof: screenshot path, `gh` API JSON excerpt (no tokens), DNS quer
 | Open defect (historical) | Contact mailto obfuscation — previously fixed/owner-configured; re-check after next deploy |
 | Not claimed (as of live audit 13:29) | DNSSEC (no DS); HSTS absent on live until `_headers` deploy; Search Console submit may still be pending |
 | Follow-up | Local branch `audit-fixes-2026-10-31` adds HSTS + legal scrub — **not pushed** (E-WEB-AUDIT-01) |
+
+## E-WEB-AUDIT-01 — Full audit + legal scrub (local branch)
+
+| Field | Value |
+|-------|-------|
+| Status | **VERIFIED** local; live deploy **PENDING** |
+| Claim | Legal entity scrub + HSTS/audit fixes on branch `audit-fixes-2026-10-31` |
+| Evidence | Commits `abcf71f`, `ff0fce6`; `/workspace/angutek/angutek-web-evidence/FULL-AUDIT-2026-10-31.md` |
+| Not claimed | Production equals this branch until owner merge |
+
+## E-P12-PACK-01 — Phase 12 validation pack
+
+| Field | Value |
+|-------|-------|
+| Status | **VERIFIED** local docs |
+| Claim | Targets, suppliers, shortlist, pricing, outreach drafts, tracker, criteria, scorecard, playbook prepared; **no emails sent** |
+| Evidence | `/workspace/angutek/phase12/` and `docs/phase12/` |
+| Window | 2026-10-31 → 2026-11-30 Asia/Dubai |
+
+## E-P13-SPEC-01 — Phase 13 MVP specification
+
+| Field | Value |
+|-------|-------|
+| Status | **VERIFIED** local spec |
+| Claim | MVP scope documented; ADR-0006; templates for quote/commission/deal log |
+| Evidence | `docs/phase13/MVP-SPEC.md`, `docs/decisions/ADR-0006-parts-mvp-scope.md` |
+| Not claimed | MVP ops launched |
+
+## E-P17-DISC-01 — Later product discovery packs
+
+| Field | Value |
+|-------|-------|
+| Status | **VERIFIED** local docs |
+| Claim | Process + Mobile + Flowora + marketplace prep + payments/accounts/Azure defer + ADR-0007 analytics |
+| Evidence | `docs/products/**`, `docs/phase14–16/**`, `docs/decisions/ADR-0007-analytics-deferred.md` |
+| Not claimed | Any of these products LIVE or under construction |
+
+## E-OWNER-LIST-01 — Owner action list
+
+| Field | Value |
+|-------|-------|
+| Status | **VERIFIED** local |
+| Claim | Consolidated owner one-sitting list written |
+| Evidence | `/workspace/angutek/docs/OWNER-ACTION-LIST.md` |
+
+**Register last updated:** 2026-10-31 15:10 (Asia/Dubai)
