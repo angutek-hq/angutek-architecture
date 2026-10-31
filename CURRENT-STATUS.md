@@ -13,7 +13,7 @@
 | GitHub user `angutek` | OWNER-REPORTED / profile set | Profile avatar/name/bio/URL set (see Evidence) |
 | GitHub org `angutek-hq` | OWNER-REPORTED created | Free plan; https://github.com/angutek-hq ; created 2026-10-31 |
 | Repo `angutek-architecture` | PENDING transfer verification | Transfer initiated 2026-10-31 00:38 Asia/Dubai |
-| Domain `angutek.com` | OWNER-REPORTED | On Cloudflare; A `@` → `76.76.21.21` pending owner |
+| Domain `angutek.com` | VERIFIED 2026-10-31 | On Cloudflare; old A record deleted; CNAME @ and www → angutek-web.pages.dev (proxied) |
 | Cloudflare email → `admin@angutek.com` | PENDING | Owner-reported change incomplete / unverified |
 | Architecture docs v1.0 | LOCAL STAGING READY | This tree under `/workspace/angutek/repo-staging/angutek-architecture/` |
 | ANGUTEK.com public site | **LIVE** | Since 2026-10-31 07:33 (UTC+4); Cloudflare Pages `angutek-web`, main `b1a7bbd`; E-WEB-LIVE-01, ADR-0004 |
