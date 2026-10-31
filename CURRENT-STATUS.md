@@ -1,6 +1,6 @@
 # ANGUTEK™ CURRENT-STATUS
 
-**Last updated:** 2026-10-31 00:39 (Asia/Dubai, UTC+4)  
+**Last updated:** 2026-10-31 07:40 (Asia/Dubai, UTC+4)  
 **Master Context:** `ANGUTEK-MASTER-CONTEXT.md`  
 **Evidence:** `docs/evidence/EVIDENCE-REGISTER.md`
 
@@ -16,7 +16,7 @@
 | Domain `angutek.com` | OWNER-REPORTED | On Cloudflare; A `@` → `76.76.21.21` pending owner |
 | Cloudflare email → `admin@angutek.com` | PENDING | Owner-reported change incomplete / unverified |
 | Architecture docs v1.0 | LOCAL STAGING READY | This tree under `/workspace/angutek/repo-staging/angutek-architecture/` |
-| ANGUTEK.com public site | NOT LIVE on apex | Build not started as production site under new architecture tree |
+| ANGUTEK.com public site | **LIVE** | Since 2026-10-31 07:33 (UTC+4); Cloudflare Pages `angutek-web`, main `b1a7bbd`; E-WEB-LIVE-01, ADR-0004 |
 | 2FA on critical accounts | PENDING | Owner action |
 | Cost | $0 | Nothing paid this session |
 
@@ -48,3 +48,30 @@
 ## Cost
 
 **$0**
+
+## Session 2026-10-31 07:21 Asia/Dubai (Phase 3 local web)
+
+- ANGUTEK.com V1 built **locally** at sibling path `/workspace/angutek/angutek-web/` (not inside this architecture repo).
+- Web commit: `3cd62ffd5ca2e018e1d8fa5e938874a68d7ea725` (local main; not pushed).
+- Evidence: `/workspace/angutek/angutek-web-evidence/TEST-REPORT.md` — DONE-WITH-EVIDENCE (local).
+- Live GitHub org/repo state: **NOT VERIFIED** this session (no `gh` / no push).
+- Phase 3 status: local build complete; preview deploy + owner release still pending.
+
+### Next 3 actions (updated)
+1. Create private `angutek-hq/angutek-web` and upload local web tree (authorised ANGUTEK GitHub only).
+2. Cloudflare preview deploy (no production DNS cutover yet).
+3. Owner release approval for production.
+
+## Session 2026-10-31 07:40 Asia/Dubai (Production release)
+
+**ANGUTEK.com: LIVE** — https://angutek.com/ (apex canonical; www 301 → apex).
+- Evidence: `angutek-web-evidence/PRODUCTION-RELEASE-2026-10-31.md` (E-WEB-LIVE-01); hosting decision ADR-0004.
+- Release gate §26: all PASS; owner approved 07:30.
+
+### Open items
+1. GitHub 2FA — verify enabled (owner).
+2. Cloudflare account owned by TravelTrip gmail → migrate to ANGUTEK account.
+3. Google Search Console — in progress (verify angutek.com, submit sitemap).
+4. SSL mode Full → Full (strict) considered; n/a for Pages (Cloudflare-managed origin).
+5. Fix contact email: disable Cloudflare Email Address Obfuscation (conflicts with CSP; mailto shows "[email protected]").
+6. Optional: enable DNSSEC (no DS record) and HSTS.
