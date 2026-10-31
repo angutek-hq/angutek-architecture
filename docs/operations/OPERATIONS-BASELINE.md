@@ -64,7 +64,7 @@ A **6-hourly** health-check routine runs against production and:
 | Contact | 200; `mailto:admin@angutek.com`; total ≈ 359 ms |
 | TLS | CN=`angutek.com`; issuer=Google Trust Services **WE1**; notBefore=2026-10-31 02:34:29 GMT; **notAfter=2027-01-29 03:34:26 GMT**; **89 days** remaining |
 | Headers PRESENT | `Content-Security-Policy`, `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`, `Permissions-Policy`, `Cross-Origin-Opener-Policy: same-origin` |
-| Headers ABSENT | `Strict-Transport-Security` (**HSTS off**) |
+| Headers ABSENT (live as of 2026-10-31 13:29) | `Strict-Transport-Security` (**HSTS off** on live). Local fix on `audit-fixes-2026-10-31` `_headers` (`max-age=31536000`, no preload) — pending merge/deploy. |
 
 Log path: `/workspace/angutek/ops/health-log.md`
 
