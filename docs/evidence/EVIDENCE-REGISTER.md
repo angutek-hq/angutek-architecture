@@ -111,3 +111,14 @@ a03653795619b6c589e3d96dccbad7aaaa9225bd13672661121bf3438235c538  icon-512.png
 ### How to upgrade a row to VERIFIED
 
 Attach dated proof: screenshot path, `gh` API JSON excerpt (no tokens), DNS query output, or commit SHA on the org repo — then change Status to **VERIFIED** and cite the proof path here.
+
+## E-WEB-LIVE-01 — ANGUTEK.com production release
+
+| Field | Value |
+|-------|-------|
+| Status | **VERIFIED** (live curl/openssl checks 2026-10-31 ~07:40 Asia/Dubai) |
+| Claim | angutek.com LIVE on Cloudflare Pages `angutek-web`, repo `angutek-hq/angutek-web` main `b1a7bbd`, went live 2026-10-31 07:33 (UTC+4) |
+| Evidence | `/workspace/angutek/angutek-web-evidence/PRODUCTION-RELEASE-2026-10-31.md`; ADR-0004 |
+| Results | 7 V1 pages 200; /nope 404; www→apex 301; TLS Google Trust Services WE1, expires 2027-01-29; sitemap/robots/og-image 200; release gate §26 all PASS |
+| Open defect | Contact mailto broken by Cloudflare Email Obfuscation vs CSP — disable obfuscation |
+| Not claimed | DNSSEC (no DS), HSTS, Search Console verification |
