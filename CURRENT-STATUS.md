@@ -1,6 +1,6 @@
 # ANGUTEK™ CURRENT-STATUS
 
-**Last updated:** 2026-10-31 13:26 (Asia/Dubai, UTC+4)  
+**Last updated:** 2026-10-31 13:40 (Asia/Dubai, UTC+4)
 **Master Context:** `ANGUTEK-MASTER-CONTEXT.md`  
 **Evidence:** `docs/evidence/EVIDENCE-REGISTER.md`
 
@@ -101,6 +101,28 @@
 - No spend / no paid ads / no inventory purchase  
 - No new service sign-ups  
 - No `gh` CLI  
+
+## Cost
+
+**$0** (unchanged)
+
+
+## Session 2026-10-31 13:40 Asia/Dubai (FULL AUDIT + legal scrub)
+
+**Public site legal entity scrub (URGENT owner correction)**
+- Removed ABDULLAH TRADING – F.Z.C and legal-relationship wording from all public `angutek-web` files.
+- Local commit `abcf71f` on branch `audit-fixes-2026-10-31` (from `phase12-parts`).
+- Grep proof: zero hits for abdullah / f.z.c / fzc / master brand / operated by / owned by / trademark of.
+- **Live still shows old footer until owner merges/deploys this branch.**
+
+**Audit fixes commit** `ff0fce6` (same branch, not pushed): HSTS + asset cache in `_headers`, Organization microdata (no address/phone/legalName), og:locale, 404 noindex, CSP-safe CSS utilities, native pillars list, root `favicon.ico` tracked.
+
+**Evidence:** `/workspace/angutek/angutek-web-evidence/FULL-AUDIT-2026-10-31.md`
+
+### Next 3 actions
+1. **Owner:** merge/push `audit-fixes-2026-10-31` → `angutek-hq/angutek-web` main (legal scrub first priority).
+2. **Owner:** Cloudflare account migration off TravelTrip gmail; enable DNSSEC; confirm HSTS after deploy.
+3. Continue Phase 12 validation outreach (owner-approved sends only).
 
 ## Cost
 
