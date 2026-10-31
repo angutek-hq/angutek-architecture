@@ -29,7 +29,7 @@
 | A-03 | GitHub org `angutek-hq` | CREATED (free) 2026-10-31 | E-GH-ORG-01 |
 | A-04 | `angutek-architecture` under org | TRANSFER PENDING VERIFICATION | E-GH-REPO-01 |
 | A-05 | Cloudflare account | OWNER-REPORTED complete; email change PENDING | E-CF-01 |
-| A-06 | `angutek.com` on Cloudflare | OWNER-REPORTED; A record pending owner | E-DNS-01 |
+| A-06 | `angutek.com` on Cloudflare | VERIFIED 2026-10-31; old A record deleted, CNAME to Pages | E-DNS-01 |
 | A-07 | Foundation security (2FA) | PENDING | E-SEC-01 |
 
 ## Session 2026-10-31 ~00:39 Asia/Dubai
