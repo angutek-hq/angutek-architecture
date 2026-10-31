@@ -2,7 +2,7 @@
 
 **Rule:** Mark **VERIFIED** only when evidence is listed below and still applicable. Otherwise use **PENDING** or **OWNER-REPORTED**.  
 **Timezone:** Asia/Dubai (UTC+4)  
-**Last updated:** 2026-10-31 00:39
+**Last updated:** 2026-10-31 13:40 (Asia/Dubai)
 
 ---
 
@@ -75,9 +75,9 @@ a03653795619b6c589e3d96dccbad7aaaa9225bd13672661121bf3438235c538  icon-512.png
 
 | Field | Value |
 |-------|-------|
-| Status | Domain **OWNER-REPORTED** on Cloudflare; A record **PENDING** owner |
-| Claim | Domain `angutek.com` registered and on Cloudflare DNS |
-| Evidence | Owner/prior agent reports NS on Cloudflare. A record `@` → `76.76.21.21` **pending owner** |
+| Status | Domain **VERIFIED** on Cloudflare (2026-10-31) |
+| Claim | Domain `angutek.com` on Cloudflare DNS; apex+www CNAME → `angutek-web.pages.dev` (proxied); old A removed |
+| Evidence | Live HTTPS 200; www 301→apex; DoH NS `eve`/`ishaan`.ns.cloudflare.com; A/AAAA are Cloudflare anycast. **No DS** → DNSSEC still off. |
 | VERIFIED? | A record **not** verified as published |
 
 ## E-EMAIL-01 — Email policy addresses
@@ -120,5 +120,6 @@ Attach dated proof: screenshot path, `gh` API JSON excerpt (no tokens), DNS quer
 | Claim | angutek.com LIVE on Cloudflare Pages `angutek-web`, repo `angutek-hq/angutek-web` main `b1a7bbd`, went live 2026-10-31 07:33 (UTC+4) |
 | Evidence | `/workspace/angutek/angutek-web-evidence/PRODUCTION-RELEASE-2026-10-31.md`; ADR-0004 |
 | Results | 7 V1 pages 200; /nope 404; www→apex 301; TLS Google Trust Services WE1, expires 2027-01-29; sitemap/robots/og-image 200; release gate §26 all PASS |
-| Open defect | Contact mailto broken by Cloudflare Email Obfuscation vs CSP — disable obfuscation |
-| Not claimed | DNSSEC (no DS), HSTS, Search Console verification |
+| Open defect (historical) | Contact mailto obfuscation — previously fixed/owner-configured; re-check after next deploy |
+| Not claimed (as of live audit 13:29) | DNSSEC (no DS); HSTS absent on live until `_headers` deploy; Search Console submit may still be pending |
+| Follow-up | Local branch `audit-fixes-2026-10-31` adds HSTS + legal scrub — **not pushed** (E-WEB-AUDIT-01) |
